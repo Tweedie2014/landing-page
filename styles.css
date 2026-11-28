@@ -1,0 +1,59 @@
+div {
+    outline:2px solid black;
+}
+
+.topcontainer{
+    display:flex;
+    flex-direction: column;
+    height: 400px;
+    width:1000px;
+    margin:auto;
+}
+
+.topcontainer .header{
+    height:100px;
+}
+
+.topcontainer .belowHeader{
+    flex:1;
+    display:flex;
+}
+
+.header{
+    display:flex;
+}
+
+.header div{
+    flex:1;
+}
+
+.header .name{
+    justify-content: flex-start;
+}
+
+.header .buttons{
+    display:flex;
+    justify-content: center;
+}
+
+.buttons button{
+    flex:1;
+}
+
+.belowHeader div{
+    flex:1;
+}
+
+.videodesc{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    gap:8px;
+}
+
+.videoembed{
+    display:flex;
+    justify-content: flex-start;
+    align-items: center;
+}
